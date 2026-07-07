@@ -21,7 +21,7 @@ classifiers = [
 
 [project.optional-dependencies]
 dev = [
-    "baw==1.79.0"
+    "baw==1.87.1"
 ]
 
 [project.urls]
@@ -30,8 +30,8 @@ Repository = "https://github.com/cobdh/dev"
 
 [build-system]
 requires = [
-    "setuptools>=82.0.1",
-    "wheel>=0.46.3"
+    "setuptools>=83.0.0",
+    "wheel>=0.47.0"
 ]
 build-backend = "setuptools.build_meta"
 
